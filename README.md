@@ -1,4 +1,4 @@
-# LLM-Assisted Educational Feedback Generation
+# LLM-Assisted Educational Feedback Generation (On Progress)
 
 ## Overview
 
@@ -44,9 +44,7 @@ Generated feedback is assessed for accuracy, relevance, coherence, and pedagogic
 
 ## Future Work
 
-* Multilingual educational feedback generation
-* Explainable feedback systems
-* Adaptive learning pathways using LLMs
+
 
 ## Author
 
